@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <title>OnlyAlex :: Domača Stran</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="image/favico.png">
+</head>
+<body>
+    <header class="topbar">
+        <div class="logo"><font face="Brush Script MT" style="color: #00ffee;">Only</font>Alex</div>
+        <nav class="nav">
+            <a href="#">DOMOV</a>
+            <a href="posts/posts.html">OBJAVE</a>
+            <a href="#" onclick="alert('TRENUTNO ZAPRT')">Discord server</a>
+        </nav>
+        <button class="btn primary" id="loginBtn">Prijava</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <img src="image/avatar.gif" alt="Creator" class="avatar">
+            <h1>Alexino – Ustvarjalec vsebin</h1>
+            <p>Podpri moje projekte, ekskluzivne objave in zakulisne vsebine.</p>
+            <button class="btn dead" title="ZAPRTO">Postani podpornik</button>
+        </div>
+    </section>
+
+    <main class="layout">
+        <section class="card about" id="about">
+            <h2>O meni</h2>
+            <p>
+                Sem ustvarjalec, ki dela na projektih, vodi skupnost in pripravlja ekskluzivne vsebine
+                za svoje podpornike. S donacijo mi omogočaš nadaljnje ustvarjanje in razvoj novih projektov, idelovanje novih
+                videoposnetkov, večjih popotovanj in še več. Hvala za tvojo podporo!
+            </p>
+            <p>.</p>
+            <strong>Palim na BMW-je, Monster pa lepe žene!</strong>
+            <p>.</p>
+            <button class="btn dead" title="ZAPRTO">Discord strežnik (PLAČLJIV)</button>
+          
+        </section>
+
+        <section class="card tiers" id="tiers">
+            <h2>Donacije s kriptovalutami</h2>
+            <p class="muted">Podpri moje projekte z direktno kripto donacijo. Hvala za vsak prispevek.</p>
+
+            <div class="tiers-grid">
+                <div class="tier tier-featured">
+                    <h3>Bitcoin (BTC)</h3>
+                    <p class="price">Naslov:</p>
+                    <code class="wallet">bc1qnt0kjknnhhzr4rru8szjmulfnj5vsem5mh3xz5</code>
+                    <button class="btn secondary copy-btn" data-wallet="bc1qnt0kjknnhhzr4rru8szjmulfnj5vsem5mh3xz5">Kopiraj naslov</button>
+                    <a class="btn primary donate-btn" href="https://www.binance.com/en/send" target="_blank">Doniraj</a>
+                </div>
+
+                <div class="tier">
+                    <h3>BNB Smart Chain (BNB)</h3>
+                    <p class="price">Naslov:</p>
+                    <code class="wallet">0x25b13241fBA3F06982Fb1FFC316512286f1e48f6</code>
+                    <button class="btn secondary copy-btn" data-wallet="0x25b13241fBA3F06982Fb1FFC316512286f1e48f6">Kopiraj naslov</button>
+                    <a class="btn primary donate-btn" href="https://www.binance.com/en/send" target="_blank">Doniraj</a>
+                </div>
+
+                <div class="tier tier-money">
+                    <h3>Ethereum (ETH)</h3>
+                    <p class="price">Naslov:</p>
+                    <code class="wallet">0x25b13241fBA3F06982Fb1FFC316512286f1e48f6</code>
+                    <button class="btn secondary copy-btn" data-wallet="0x25b13241fBA3F06982Fb1FFC316512286f1e48f6">Kopiraj naslov</button>
+                    <a class="btn primary donate-btn" href="https://www.binance.com/en/send" target="_blank">Doniraj</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="card posts" id="posts">
+            <h2>Objave</h2>
+            <div class="post">
+                <h3>UVOD</h3>
+                <span class="tag tag-free">Zastonj</span>
+                <p>Uvod v nov portal. Brez oglasov, brez težav in najboljša kvaliteta videa.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal za prijavo -->
+    <div class="modal-backdrop" id="loginModal">
+        <div class="modal">
+            <h2>Prijava</h2>
+            <input type="email" placeholder="Email" class="input" id="emailInput">
+            <input type="password" placeholder="Geslo" class="input" id="passInput">
+            <button class="btn primary" id="confirmLogin">Prijava</button>
+            <button class="btn ghost" id="closeLogin">Zapri</button>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
